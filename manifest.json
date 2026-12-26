@@ -1,0 +1,9 @@
+{
+	"id": "cardleaf",
+	"name": "Cardleaf",
+	"version": "0.1.0",
+	"minAppVersion": "1.8.0",
+	"description": "Create flashcards from your notes, review them with FSRS spaced repetition and exchange decks with Anki.",
+	"author": "Cardleaf contributors",
+	"isDesktopOnly": false
+}
